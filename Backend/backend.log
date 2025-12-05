@@ -1,0 +1,30 @@
+
+> worldtoycenter-backend@1.0.0 start
+> node server.js
+
+(node:94397) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+✅ SUCCESS Server is running on port 4000
+ℹ️  INFO Visit: http://localhost:4000
+⚠️  WARN MongoDB not connected - check your IP whitelist in MongoDB Atlas
+✅ SUCCESS MongoDB connected successfully
+✅ SUCCESS Best sellers fetched successfully
+Details: { count: 5 }
+✅ SUCCESS Categories fetched successfully
+Details: { count: 2 }
+✅ SUCCESS Categories fetched successfully
+Details: { count: 2 }
+✅ SUCCESS Best sellers fetched successfully
+Details: { count: 5 }
+✅ SUCCESS Best sellers fetched successfully
+Details: { count: 5 }
+✅ SUCCESS Best sellers fetched successfully
+Details: { count: 5 }
+✅ SUCCESS Best sellers fetched successfully
+Details: { count: 5 }
+✅ SUCCESS Best sellers fetched successfully
+Details: { count: 5 }
+✅ SUCCESS Best sellers fetched successfully
+Details: { count: 5 }
+✅ SUCCESS Best sellers fetched successfully
+Details: { count: 5 }

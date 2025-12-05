@@ -1,0 +1,66 @@
+<svg viewBox="0 0 400 450" xmlns="http://www.w3.org/2000/svg">
+  <!-- Background circle for earth -->
+  <circle cx="200" cy="180" r="90" fill="#4BADE8" stroke="#2C5F8F" stroke-width="2"/>
+  
+  <!-- Earth continents (simplified) -->
+  <g fill="#7BC043">
+    <!-- North America -->
+    <ellipse cx="140" cy="150" rx="25" ry="35"/>
+    <!-- South America -->
+    <ellipse cx="155" cy="200" rx="18" ry="28"/>
+    <!-- Africa -->
+    <ellipse cx="210" cy="190" rx="20" ry="32"/>
+    <!-- Europe -->
+    <ellipse cx="235" cy="155" rx="15" ry="20"/>
+  </g>
+
+  <!-- Bear body -->
+  <ellipse cx="200" cy="230" rx="65" ry="80" fill="#D4A574" stroke="#8B6914" stroke-width="2"/>
+
+  <!-- Bear head -->
+  <circle cx="200" cy="120" r="55" fill="#D4A574" stroke="#8B6914" stroke-width="2"/>
+
+  <!-- Bear ears -->
+  <circle cx="160" cy="75" r="22" fill="#D4A574" stroke="#8B6914" stroke-width="2"/>
+  <circle cx="240" cy="75" r="22" fill="#D4A574" stroke="#8B6914" stroke-width="2"/>
+  <circle cx="160" cy="75" r="12" fill="#C9945F"/>
+  <circle cx="240" cy="75" r="12" fill="#C9945F"/>
+
+  <!-- Bear eyes -->
+  <circle cx="180" cy="105" r="6" fill="#000"/>
+  <circle cx="220" cy="105" r="6" fill="#000"/>
+  <circle cx="182" cy="103" r="2" fill="#FFF"/>
+  <circle cx="222" cy="103" r="2" fill="#FFF"/>
+
+  <!-- Bear snout -->
+  <ellipse cx="200" cy="130" rx="20" ry="25" fill="#C9945F" stroke="#8B6914" stroke-width="1"/>
+
+  <!-- Bear nose -->
+  <ellipse cx="200" cy="125" rx="6" ry="8" fill="#000"/>
+
+  <!-- Bear mouth -->
+  <path d="M 200 135 Q 195 140 190 138" stroke="#000" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <path d="M 200 135 Q 205 140 210 138" stroke="#000" stroke-width="2" fill="none" stroke-linecap="round"/>
+
+  <!-- Bear arms -->
+  <ellipse cx="155" cy="210" rx="20" ry="50" fill="#D4A574" stroke="#8B6914" stroke-width="2" transform="rotate(-25 155 210)"/>
+  <ellipse cx="245" cy="210" rx="20" ry="50" fill="#D4A574" stroke="#8B6914" stroke-width="2" transform="rotate(25 245 210)"/>
+
+  <!-- Bear paws (front) -->
+  <ellipse cx="140" cy="300" rx="18" ry="28" fill="#D4A574" stroke="#8B6914" stroke-width="2"/>
+  <ellipse cx="260" cy="300" rx="18" ry="28" fill="#D4A574" stroke="#8B6914" stroke-width="2"/>
+
+  <!-- Paw pads -->
+  <circle cx="140" cy="315" r="8" fill="#C9945F"/>
+  <circle cx="260" cy="315" r="8" fill="#C9945F"/>
+
+  <!-- Star -->
+  <g transform="translate(310, 90)">
+    <path d="M 0,-20 L 5,-8 L 18,-5 L 10,2 L 12,15 L 0,9 L -12,15 L -10,2 L -18,-5 L -5,-8 Z" fill="#FFD700" stroke="#FFA500" stroke-width="1.5"/>
+  </g>
+
+  <!-- Text -->
+  <text x="200" y="390" font-family="Georgia, serif" font-size="32" font-weight="bold" text-anchor="middle" fill="#5D4E37">
+    WORLD TOY CENTER
+  </text>
+</svg>
